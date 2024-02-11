@@ -1,6 +1,6 @@
 # Rename, organize, and ask questions on files
 
-https://github.com/dounan/chat-pc-site/assets/1095431/1833c7e7-51b3-4b73-a7d0-7914dcac61bf
+https://github.com/dounan/chat-pc-site/assets/1095431/53c15298-e7f7-4195-9c1b-cdc039eae0f9
 
 # Ask questions on the contents of a folder (local knowledgebase)
 
