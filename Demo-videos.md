@@ -2,6 +2,10 @@
 
 https://github.com/dounan/chat-pc-site/assets/1095431/8e9c272e-fde8-44a4-9ecf-dcb7b3310385
 
+# Learn faster and more effectively
+
+https://github.com/dounan/chat-pc-site/assets/1095431/e35fbc1c-1ce6-4961-a76c-d44c64d24f36
+
 # Ask questions on the contents of a folder (local knowledgebase)
 
 https://github.com/dounan/chat-pc-site/assets/1095431/bb0ff036-5264-4b35-a77e-64e7346544df
