@@ -4,6 +4,9 @@ https://github.com/dounan/chat-pc-site/assets/1095431/8e9c272e-fde8-44a4-9ecf-dc
 
 # Learn faster and more effectively
 
+https://github.com/dounan/chat-pc-site/assets/1095431/287ef590-f85d-4639-9dd0-96894b66501b
+
+(old, delete)
 https://github.com/dounan/chat-pc-site/assets/1095431/3373db70-e98b-417f-a46b-8384f4b5b747
 
 # Ask questions on the contents of a folder (local knowledgebase)
