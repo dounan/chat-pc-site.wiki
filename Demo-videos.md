@@ -6,6 +6,8 @@ https://github.com/dounan/chat-pc-site/assets/1095431/9027eb68-810e-455a-948d-ff
 
 https://github.com/dounan/chat-pc-site/assets/1095431/287ef590-f85d-4639-9dd0-96894b66501b
 
+# Write more confidently
+
 # Ask questions on the contents of a folder (local knowledgebase)
 
 https://github.com/dounan/chat-pc-site/assets/1095431/bb0ff036-5264-4b35-a77e-64e7346544df
