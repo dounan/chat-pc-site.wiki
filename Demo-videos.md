@@ -10,6 +10,10 @@ https://github.com/dounan/chat-pc-site/assets/1095431/287ef590-f85d-4639-9dd0-96
 
 https://github.com/dounan/chat-pc-site/assets/1095431/7ed3e18a-0f45-4632-9c80-547be3b5e161
 
+# GPT internet access
+
+https://github.com/dounan/chat-pc-site/assets/1095431/73567507-3b0a-4605-b845-eb2573b588de
+
 # Ask questions on the contents of a folder (local knowledgebase)
 
 https://github.com/dounan/chat-pc-site/assets/1095431/bb0ff036-5264-4b35-a77e-64e7346544df
