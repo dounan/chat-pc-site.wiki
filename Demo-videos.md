@@ -3,6 +3,10 @@
 
 https://github.com/dounan/chat-pc-site/assets/1095431/488fe44c-038a-4965-8661-b627dae56d20
 
+# Organize files (no question asking)
+
+https://github.com/dounan/chat-pc-site/assets/1095431/6d5c9fce-9954-4e94-9b3e-a7db58946f11
+
 # Rename, organize, and ask questions on files
 
 https://github.com/dounan/chat-pc-site/assets/1095431/9027eb68-810e-455a-948d-ffc8f1c039f1
