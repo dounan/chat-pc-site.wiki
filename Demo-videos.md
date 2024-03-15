@@ -1,6 +1,8 @@
 # Find answers from files
 
+https://github.com/dounan/chat-pc-site/assets/1095431/36ded333-e27e-43ce-9c21-f71d6372af59
 
+(old)
 https://github.com/dounan/chat-pc-site/assets/1095431/488fe44c-038a-4965-8661-b627dae56d20
 
 # Organize files (no question asking)
