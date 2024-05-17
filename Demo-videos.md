@@ -1,7 +1,3 @@
-# Auto import attachments
-
-https://github.com/dounan/chat-pc-site/assets/1095431/89b2efd6-1f06-4c37-8d52-5bda8d9ca659
-
 # Find answers from files
 
 https://github.com/dounan/chat-pc-site/assets/1095431/36ded333-e27e-43ce-9c21-f71d6372af59
